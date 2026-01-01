@@ -1,0 +1,8 @@
+selenium
+webdriver-manager
+transformers 
+torch 
+accelerate
+bitsandbytes
+matplotlib 
+seaborn
